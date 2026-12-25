@@ -1,0 +1,9 @@
+﻿etape,lignes_avant,lignes_apres,ecart,decision
+lecture typée,9565,9565,0,dtype=str ; conversions explicites ensuite
+réparation rekrute + harmonisation sources,9565,9565,0,titre/ville/entreprise relus dans la description
+dédoublonnage par URL normalisée,9565,9565,0,garder la description la plus longue
+filtre tech (est_tech),9565,5829,-3736,intitulé + compétences
+exclusion annonces multipostes,5829,5762,-67,1 annonce = 1 poste
+"dédoublonnage (titre, entreprise, ville)",5762,5545,-217,garder la version la plus complète
+extraction expérience/études/contrat/date,5545,5545,0,colonnes *_origine
+paires annotées + 17 variables,1200,1200,0,table prête pour la modélisation

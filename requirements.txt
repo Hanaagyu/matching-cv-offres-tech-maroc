@@ -1,0 +1,17 @@
+# Application (Streamlit Community Cloud lit ce fichier à la racine)
+streamlit>=1.40
+folium>=0.17
+streamlit-folium>=0.22
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.1
+# Entraînement et interprétation (src/modeling)
+shap>=0.46
+matplotlib>=3.8
+# Notebooks (notebooks/)
+jupyter>=1.0
+ipykernel>=6.29
+seaborn>=0.13
+missingno>=0.5
+# sentence-transformers  # optionnel : M2 en Sentence-BERT au lieu du substitut LSA

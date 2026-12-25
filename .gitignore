@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pkl
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.DS_Store
+build/
+# sorties de la collecte (le jeu brut livré est data/raw/)
+src/scraping/multi_sources/data/
+data/processed/collect_khdma.csv

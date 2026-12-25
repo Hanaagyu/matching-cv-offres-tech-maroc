@@ -1,0 +1,38 @@
+﻿jeu,colonne,dtype,n_uniques,pct_manquants,exemple,unite,signification
+offres,offer_id,str,9565,0.0,189692,,
+offres,job_title,str,8808,0.0,Sécurité Cloud (F/H),texte,intitulé du poste
+offres,company,str,624,31.9,Sofrecom Maroc,,
+offres,description,str,7987,0.0,Découvrez l’offre d’emploi Ingénieur Dev,texte,texte de l'annonce
+offres,required_skills,str,1888,52.9,ServiceNow,liste,compétences demandées
+offres,experience_required,str,32,83.1,Confirmé (5 à 10 ans),années,expérience demandée
+offres,education_required,str,74,70.5,Ecole d'ingénieur,bac+N,diplôme demandé
+offres,contract_type,str,41,4.0,CDI,catégorie,type de contrat
+offres,employment_type,str,4,44.7,Non précisé (mode non indiqué),,
+offres,sector,str,54,37.5,developpement_logiciel,,
+offres,city,str,622,45.4,Ingénieur DevSecOps,catégorie,ville du poste
+offres,latitude,str,39,54.8,33.5731,degrés WGS84,latitude du centre de la ville
+offres,longitude,str,41,54.8,-7.5898,degrés WGS84,longitude du centre de la ville
+offres,publication_date,str,687,32.7,16/12/26,date,date de publication
+offres,source,str,8,0.0,rekrute,,
+offres,source_url,str,9565,0.0,https://www.rekrute.com/offre-emploi-ing,,
+cvs,cv_id,str,400,0.0,cv-0001,,
+cvs,profil,str,22,0.0,admin_reseaux,,
+cvs,titre_profil,str,161,0.0,Administrateur Réseaux,,
+cvs,secteur,str,10,0.0,reseaux_systemes,,
+cvs,seniorite,str,4,0.0,confirme,,
+cvs,annees_experience,int64,16,0.0,5,années,expérience du candidat
+cvs,niveau_etudes_num,int64,3,0.0,5,bac+N,niveau d'études du candidat
+cvs,diplome,str,4,0.0,Diplôme d'ingénieur d'État,,
+cvs,ecole,str,21,0.0,UM6P,,
+cvs,competences,str,394,0.0,Cisco|Firewall|LAN/WAN|Python|Switching|,liste,compétences du candidat
+cvs,nb_competences,int64,14,0.0,6,,
+cvs,certifications,str,34,74.8,CCNA,,
+cvs,langues,str,3,0.0,Français|Anglais (B2)|Arabe,,
+cvs,ville,str,16,0.0,El Jadida,catégorie,ville du domicile du candidat
+cvs,latitude,float64,16,0.0,33.25682,degrés WGS84,latitude du centre de la ville
+cvs,longitude,float64,16,0.0,-8.50882,degrés WGS84,longitude du centre de la ville
+cvs,rayon_mobilite_km,int64,5,0.0,300,km,distance maximale acceptée
+cvs,teletravail_ok,bool,2,0.0,False,,
+cvs,contrats,str,9,0.0,CDI|Freelance,liste,contrats recherchés
+cvs,experiences,str,272,15.5,opérateur télécom (31 mois) ; éditeur de,,
+cvs,texte_cv,str,400,0.0,Administrateur Réseaux – 5 an(s) d'expér,,
