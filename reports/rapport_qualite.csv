@@ -1,0 +1,11 @@
+﻿variable,manquant_%,invalides,aberrantes,statut,decision
+offer_id,0.0,0,0,OK,"conserver ; dédoublonner par URL puis par (titre, entreprise, ville)"
+job_title,0.0,354,0,Attention,réparer les lignes rekrute décalées depuis la description
+description,0.0,5072,0,Problème,garder ; signaler description_tronquee ; limite documentée
+required_skills,52.9,0,0,Attention,compléter par extraction dans le titre et la description (référentiel de compétences)
+experience_required,86.7,248,0,Problème,recoder « 0.0 ans » en manquant ; extraire de la description ; règle du titre (hypothèse H-EXP)
+education_required,70.5,0,0,Problème,extraire bac+N de la description ; sinon manquant
+contract_type,54.4,0,0,Problème,"normaliser (CDI, CDD, Freelance, Stage…) ; chercher dans le titre et la description"
+city,45.4,640,0,Problème,"normaliser avec le référentiel ; chercher dans URL, titre, description, siège (H-SIEGE)"
+publication_date,32.7,0,0,Attention,lire les deux formats ; sinon date de collecte
+source,0.0,440,0,Attention,harmoniser rekrute -> ReKrute

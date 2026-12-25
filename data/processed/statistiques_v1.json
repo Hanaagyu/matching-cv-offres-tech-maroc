@@ -1,0 +1,107 @@
+{
+ "offres_brutes": 9565,
+ "apres_dedoublonnage_url": 9565,
+ "offres_tech_avant_dedoublonnage_semantique": 5762,
+ "annonces_multipostes_exclues": 67,
+ "offres_tech_finales": 5545,
+ "cvs": 400,
+ "remplissage_offres_%": {
+  "secteur": 100.0,
+  "annees_experience_min": 58.3,
+  "niveau_etudes_num": 46.1,
+  "ville": 61.7,
+  "latitude": 61.7,
+  "date_publication": 100.0,
+  "entreprise": 93.5
+ },
+ "offres_avec_competences_%": 83.7,
+ "contrat_precise_%": 52.5,
+ "teletravail_precise_%": 21.4,
+ "offres_<=12mois_%": 65.2,
+ "par_source": {
+  "khdma.ma (agrégateur/cabinet)": 4025,
+  "khdma.ma (employeur direct)": 910,
+  "khdma.ma": 348,
+  "ReKrute": 187,
+  "Dreamjob.ma": 72,
+  "InteractJob": 2,
+  "Jawb.ma": 1
+ },
+ "par_secteur": {
+  "developpement_logiciel": 2175,
+  "data_ia": 1192,
+  "cloud_devops": 575,
+  "reseaux_systemes": 451,
+  "cybersecurite": 378,
+  "erp_si": 370,
+  "gestion_projet_it": 182,
+  "qualite_test": 160,
+  "bases_de_donnees": 52,
+  "sig_geomatique": 9,
+  "NaN": 1
+ },
+ "par_ville_top15": {
+  "NaN": 2126,
+  "Casablanca": 1898,
+  "Rabat": 911,
+  "El Jadida": 98,
+  "Salé": 93,
+  "Marrakech": 71,
+  "Fès": 64,
+  "Tanger": 36,
+  "Agadir": 31,
+  "Tissa": 30,
+  "Kénitra": 23,
+  "Assilah": 21,
+  "Aït Baha": 20,
+  "Oujda": 14,
+  "Tétouan": 14
+ },
+ "tech_raison": {
+  "titre": 5241,
+  "competences": 146,
+  "secteur_source+competences": 113,
+  "titre_mixte+competences": 32,
+  "titre_faible+competences": 13
+ },
+ "experience_origine": {
+  "NaN": 2311,
+  "titre (hypothèse H-EXP)": 1791,
+  "champ_source": 1092,
+  "description (regex)": 351
+ },
+ "niveau_etudes": {
+  "NaN": 2988,
+  "5.0": 2102,
+  "3.0": 187,
+  "2.0": 164,
+  "4.0": 102,
+  "8.0": 2
+ },
+ "contrats": {
+  "Non précisé": 2634,
+  "CDI": 1210,
+  "Freelance": 1062,
+  "Stage": 301,
+  "CDI|Alternance": 56,
+  "CDI|Freelance": 50,
+  "CDD": 45,
+  "Freelance|Alternance": 30,
+  "Alternance": 30,
+  "Intérim": 23
+ },
+ "cv_par_secteur": {
+  "developpement_logiciel": 190,
+  "data_ia": 57,
+  "reseaux_systemes": 32,
+  "cloud_devops": 30,
+  "sig_geomatique": 19,
+  "cybersecurite": 16,
+  "erp_si": 16,
+  "bases_de_donnees": 15,
+  "qualite_test": 13,
+  "gestion_projet_it": 12
+ },
+ "cv_ecart_gps_km_max": 3.2,
+ "cv_competences_hors_vocab": 8
+}

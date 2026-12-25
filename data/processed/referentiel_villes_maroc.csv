@@ -1,0 +1,67 @@
+﻿ville,latitude,longitude,region
+Casablanca,33.5731,-7.5898,Casablanca-Settat
+Rabat,34.0209,-6.8416,Rabat-Salé-Kénitra
+Salé,34.0331,-6.7985,Rabat-Salé-Kénitra
+Témara,33.9287,-6.9063,Rabat-Salé-Kénitra
+Tamesna,33.82,-6.92,Rabat-Salé-Kénitra
+Skhirat,33.852,-7.03,Rabat-Salé-Kénitra
+Kénitra,34.261,-6.5802,Rabat-Salé-Kénitra
+Khémisset,33.824,-6.066,Rabat-Salé-Kénitra
+Sidi Kacem,34.226,-5.707,Rabat-Salé-Kénitra
+Sidi Slimane,34.2648,-5.9254,Rabat-Salé-Kénitra
+Mohammedia,33.6866,-7.383,Casablanca-Settat
+Bouskoura,33.4489,-7.6486,Casablanca-Settat
+Nouaceur,33.3672,-7.58,Casablanca-Settat
+Tit Mellil,33.556,-7.486,Casablanca-Settat
+Had Soualem,33.42,-7.85,Casablanca-Settat
+Berrechid,33.2655,-7.5875,Casablanca-Settat
+Settat,33.001,-7.6166,Casablanca-Settat
+El Jadida,33.2316,-8.5007,Casablanca-Settat
+Benslimane,33.6161,-7.1219,Casablanca-Settat
+Bouznika,33.7894,-7.1597,Casablanca-Settat
+Marrakech,31.6295,-7.9811,Marrakech-Safi
+Safi,32.2994,-9.2372,Marrakech-Safi
+Essaouira,31.5085,-9.7595,Marrakech-Safi
+Benguerir,32.2359,-7.9542,Marrakech-Safi
+Youssoufia,32.2463,-8.5294,Marrakech-Safi
+Kelaat Sraghna,32.0581,-7.4103,Marrakech-Safi
+Agadir,30.4278,-9.5981,Souss-Massa
+Inezgane,30.355,-9.537,Souss-Massa
+Taroudant,30.4703,-8.877,Souss-Massa
+Tiznit,29.6974,-9.7316,Souss-Massa
+Aït Baha,30.07,-9.153,Souss-Massa
+Tanger,35.7595,-5.834,Tanger-Tétouan-Al Hoceïma
+Tétouan,35.5889,-5.3626,Tanger-Tétouan-Al Hoceïma
+Martil,35.6167,-5.275,Tanger-Tétouan-Al Hoceïma
+Fnideq,35.85,-5.357,Tanger-Tétouan-Al Hoceïma
+Larache,35.1932,-6.1557,Tanger-Tétouan-Al Hoceïma
+Ksar El Kébir,35.0017,-5.9097,Tanger-Tétouan-Al Hoceïma
+Assilah,35.465,-6.034,Tanger-Tétouan-Al Hoceïma
+Al Hoceïma,35.2517,-3.9372,Tanger-Tétouan-Al Hoceïma
+Chefchaouen,35.1688,-5.2636,Tanger-Tétouan-Al Hoceïma
+Ouezzane,34.7968,-5.5786,Tanger-Tétouan-Al Hoceïma
+Fès,34.0181,-5.0078,Fès-Meknès
+Meknès,33.8935,-5.5473,Fès-Meknès
+Ifrane,33.5228,-5.11,Fès-Meknès
+Sefrou,33.8305,-4.8353,Fès-Meknès
+Taza,34.21,-4.01,Fès-Meknès
+Tissa,34.2833,-4.6667,Fès-Meknès
+Boulemane,33.3622,-4.7303,Fès-Meknès
+Azrou,33.4342,-5.2213,Fès-Meknès
+Oujda,34.6814,-1.9086,Oriental
+Nador,35.1681,-2.9335,Oriental
+Berkane,34.92,-2.32,Oriental
+Guercif,34.2257,-3.3536,Oriental
+Béni Mellal,32.3373,-6.3498,Béni Mellal-Khénifra
+Khouribga,32.8811,-6.9063,Béni Mellal-Khénifra
+Khénifra,32.9394,-5.6675,Béni Mellal-Khénifra
+Ouarzazate,30.9189,-6.8934,Drâa-Tafilalet
+Errachidia,31.9314,-4.4249,Drâa-Tafilalet
+Midelt,32.6852,-4.7451,Drâa-Tafilalet
+Zagora,30.3324,-5.8384,Drâa-Tafilalet
+Guelmim,28.987,-10.0574,Guelmim-Oued Noun
+Sidi Ifni,29.3797,-10.173,Guelmim-Oued Noun
+Tan-Tan,28.438,-11.103,Guelmim-Oued Noun
+Assa,28.6086,-9.4269,Guelmim-Oued Noun
+Laâyoune,27.1253,-13.1625,Laâyoune-Sakia El Hamra
+Dakhla,23.6848,-15.958,Dakhla-Oued Ed-Dahab
